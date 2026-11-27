@@ -13,7 +13,7 @@ https://autopartes.pythonanywhere.com/
 # Comenzando🚀
 Estas instrucciones te permitirán obtener una copia del proyecto en funcionamiento en tu local para propósitos de desarrollo y pruebas.
 
-git clone (https://github.com/igiordano/Proyecto_UIOTEC_MVT_2025.git)
+git clone (https://github.com/igiordano/PROYECTO-DJANGO2026.git)
 
 # Descarga de instalación ZIP
 Ir a “code” > download ZIP
